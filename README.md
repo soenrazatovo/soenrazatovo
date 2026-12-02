@@ -1,10 +1,8 @@
 # 💫 A propos de moi :
 Passionné depuis longtemps par l'informatique et la programmation , je me forme actuellement au développement web.<br><br>
-🏫 Je suis actuellement en 1ère année de BTS SIO option SLAM à l'IPSSI SQY.<br>
-🌱 J'apprends à utiliser React.js, Node.js et Express.js.<br>
-🔍 Je suis à la recherche d'un stage non rémunéré de 2 mois entre 27 avril au 26 juin.<br>
-  Je suis aussi à la recherche d'une alternance pour septembre 2026. (Début possible 2 mois avant)
-
+🏫 Je suis actuellement en 2ème année de BTS SIO option SLAM à l'IPSSI SQY.<br>
+🌱 Je me perfectionne en React, en Express et en Typescript en générale.<br>
+🔍 Je suis à la recherche d'une alternance à partir de septembre 2027.<br>
 
 ## 🌐 Pour me contacter :
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/soen-razatovo-000b272b8)
