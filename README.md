@@ -1,10 +1,10 @@
 # 💫 A propos de moi :
 Passionné depuis longtemps par l'informatique et la programmation, je me forme actuellement au développement web.
-
-🏫 Je suis actuellement en 2ème année de BTS SIO option SLAM à l'IPSSI SQY.
-🌱 Je me perfectionne en React et Express, en utilisant principalement TypeScript.
-🔍 Je suis à la recherche d'une alternance à partir de septembre 2027.
-
+  
+🏫 Je suis actuellement en 2ème année de BTS SIO option SLAM à l'IPSSI SQY.  
+🌱 Je me perfectionne en React et Express, en utilisant principalement TypeScript.  
+🔍 Je suis à la recherche d'une alternance à partir de septembre 2027.  
+  
 ## 🌐 Pour me contacter :
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/soen-razatovo-000b272b8)
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:soen.razatovo@gmail.com) 
